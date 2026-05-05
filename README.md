@@ -1,1 +1,1 @@
-# sistemaStreamingPOO
+O projeto é um simulador de plataforma de vídeo onde você cria seu perfil de usuário e monta sua própria lista de favoritos. Você pode cadastrar filmes e séries com seus detalhes e usar um player para dar play ou pausar o que estiver assistindo. O foco é fazer o sistema entender que, mesmo sendo coisas diferentes, tanto o filme quanto a série podem ser controlados pelo mesmo player e guardados na mesma lista.
